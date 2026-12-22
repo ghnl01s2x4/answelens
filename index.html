@@ -37,6 +37,7 @@
       <a href="#pillars">四支柱</a>
       <a href="#features">功能</a>
       <a href="#workflow">工作流程</a>
+      <a href="#free-tool">免费诊断</a>
       <a href="#pricing">定价</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">联系我们</a>
@@ -76,6 +77,18 @@
         <div class="bar"><i style="width:0%"></i></div>
       </div>
       <div class="meter">
+        <div class="row"><span>top3_rate · TOP3 率</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
+        <div class="row"><span>first_recommend_rate · 首推率</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
+        <div class="row"><span>category_vs_brand_rate · 品类/品牌比</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
         <div class="row"><span>visibility_score · 可见度分</span><b>—</b></div>
         <div class="bar"><i style="width:0%"></i></div>
       </div>
@@ -83,7 +96,7 @@
         <div class="row"><span>citation_rate · 引用覆盖率</span><b>—</b></div>
         <div class="bar"><i style="width:0%"></i></div>
       </div>
-      <p class="hint">实际看板中，每个数字都可点击展开：原始回答、题号 × 引擎 × 次数、引用 URL、证据级别 E1/E2/E3、分母口径与样本量；无分母时显示「—」而不是 0。</p>
+      <p class="hint">实际看板中，每个数字都可点击展开：原始回答、题号 × 引擎 × 次数、引用 URL、证据级别 E1/E2/E3、分母口径与样本量；无分母时显示「—」而不是 0。TOP3 率与首推率按「有效回答」为分母，异常样本单列且不进分母；比值口径分母为 0 时显示 N/A。</p>
     </div>
   </div>
 </section>
@@ -160,7 +173,7 @@
     <div class="sec-head">
       <span class="tag">产品功能 / FEATURES</span>
       <h2>产品功能：采样、台账、指标、对比、导出、建议</h2>
-      <p>建项目 → 配题集与竞品 → 采样 → 判分 → 看指标 → 导出周报 → 出体检 → 纠偏 → 看建议，全流程在产品内闭环。</p>
+      <p>建项目 → 配题集与竞品 → 采样 → 判分 → 看指标与趋势 → 对比竞品 → 导出周报 → 出体检 → 纠偏 → 看建议，全流程在产品内闭环。</p>
     </div>
     <div class="feat-list">
       <article class="feat">
@@ -173,7 +186,7 @@
       </article>
       <article class="feat">
         <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 40 H40" stroke="#2a3460" stroke-width="3" stroke-linecap="round"/><rect x="11" y="24" width="7" height="16" fill="#7dd3fc"/><rect x="21" y="16" width="7" height="24" fill="#5eead4"/><rect x="31" y="8" width="7" height="32" fill="#f5b544"/></svg>
-        <div><h3>核心指标看板</h3><p>mention_rate 提及率、top1_share 首位率、top3_share TOP3、visibility_score 位次加权可见度分、share_of_voice 竞品份额、citation_rate 引用覆盖率、复测一致率与异常样本单列。</p><p class="kv">口径：<code>visibility = 0.9^(position-1) × 100</code>；比率先汇总分子分母再相除。</p></div>
+        <div><h3>核心指标看板</h3><p>mention_rate 提及率、top1_share 首位率、top3_rate TOP3 率、first_recommend_rate 首推率、visibility_score 位次加权可见度分、share_of_voice 竞品份额、citation_rate 引用覆盖率、复测一致率与异常样本单列。</p><p class="kv">口径：<code>visibility = 0.9^(position-1) × 100</code>；比率先汇总分子分母再相除。</p></div>
       </article>
       <article class="feat">
         <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 38 V22 M19 38 V12 M28 38 V28 M37 38 V16" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/></svg>
@@ -187,7 +200,68 @@
         <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 40 H40" stroke="#2a3460" stroke-width="3" stroke-linecap="round"/><path d="M24 6 L28 18 L40 24 L28 30 L24 42 L20 30 L8 24 L20 18 Z" fill="none" stroke="#f5b544" stroke-width="2.5" stroke-linejoin="round"/></svg>
         <div><h3>优化建议与选题</h3><p>按指标组合路由到动作：低提及 + 低验证 → 站内补答案块 / 对比表 / 首句直答；低提及 + 高验证 → 站外第三方背书；高提及 + 低准确 → 事实库纠偏；高引用 + 低份额 → 对照竞品位次差异。</p></div>
       </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 10 H38 V16 H10 Z" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M14 22 H34 M14 29 H30 M14 36 H26" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/><circle cx="12" cy="13" r="3" fill="#f5b544"/></svg>
+        <div><h3>位次抽取与首推 / TOP3 指标</h3><p>从回答原文解析有序榜单（数字编号、Markdown 列表、表格首列、顿号内联列表），抽取自身品牌与别名的 1-based 位次；未提及记为缺失而非 0。基于该位次输出 <code>top3_rate</code>（位次 ≤3 的有效回答占比）、<code>first_recommend_rate</code>（位次 =1 的占比）、<code>category_vs_brand_rate</code>（品类题提及率 ÷ 品牌题提及率，分母为 0 显示 N/A）。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6 36 L18 24 L26 30 L42 12" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 42 H42" stroke="#2a3460" stroke-width="2.5" stroke-linecap="round"/><circle cx="30" cy="22" r="3" fill="#7dd3fc"/></svg>
+        <div><h3>按平台与时间趋势</h3><p>「按平台趋势」按 engine（缺失时回退 model）分组输出提及率 / TOP3 率 / 首推率 / 平均可见度；「时间趋势」优先按轮次标签分组（≥2 轮），仅一轮时按回答日期分组（≥2 个日期）。报告（Markdown / HTML / CSV）、CLI 与看板三处口径一致。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="6" y="14" width="16" height="26" rx="2" fill="none" stroke="#5eead4" stroke-width="2.5"/><rect x="26" y="8" width="16" height="32" rx="2" fill="none" stroke="#7dd3fc" stroke-width="2.5"/><path d="M10 22 H18 M30 16 H38 M30 22 H38" stroke="#f5b544" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>竞品对比与信源结构</h3><p>项目配置竞品后自动对比「自身品牌 vs 竞品」的提及率、非品牌题提及率、URL 提及率与平均可见度；竞品名与自身品牌 / 别名 / 自身域名相同时自动跳过。报告与看板同步增加「竞品对比」区块，并列出「竞品被引而我方未被引」的引用缺口清单。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M24 15 V24 L31 28" fill="none" stroke="#f5b544" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h3>免费 GEO 诊断工具</h3><p>产品内 <code>/free-tool</code> 三步漏斗：选 B2B / B2C → 填品牌名 + 2–20 个关键词 + 联系方式 → 出诊断结果页。输出整体可见度得分、品牌提及率、平台覆盖、预估月度流失询盘与逐题答案表；结果页可直接打印或存为 PDF。全程离线计算，不引用任何外部竞品 KPI。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 12 H40" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round"/><path d="M8 24 H40" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/><path d="M8 36 H28" stroke="#f5b544" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>关键词库与 HVQ 问题生成器</h3><p>关键词库区分核心词与细分词，带意图与月搜索量；HVQ（高价值问题）生成器按「意图（认知 / 比较 / 决策 / 验证）× B2B / B2C」规则模板批量产出不重复问题，纯规则模板、不调用外部大模型。支持 CSV 导入导出，可直接作为采样题集使用。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="7" y="11" width="34" height="26" rx="3" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M20 11 V37" stroke="#7dd3fc" stroke-width="2.5"/><circle cx="13.5" cy="17" r="2.5" fill="#f5b544"/><path d="M28 17 H36 M28 24 H36 M28 31 H33" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>内容单元媒体库</h3><p>把事实、FAQ、案例、报价与素材统一沉淀为「内容单元」（<code>fact / faq / quote / case / media</code>），每条带来源 URL 与媒体地址，支持新增 / 列表 / 删除与「事实库幂等转内容单元」。看板与报告共用同一份内容资产，避免同一事实多处维护。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14 6 H34 L38 10 V42 H14 Z" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M34 6 V10 H38" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M19 18 H33 M19 24 H33 M19 30 H27" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>llms.txt 生成器</h3><p>按品牌名、域名与站内页路径生成规范 llms.txt（H1 品牌名 + 一句简介 + <code>## 内容索引</code> + 链接列表），页面不足时补默认路径、过多时截断，域名缺失时使用相对路径。体检同时新增「llms.txt 生成器」与「sitemap 分片」两项检查（URL 数超过阈值时提示拆成 sitemap index + 多个分片）。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="16" cy="16" r="7" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M30 10 H40 V20" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 22 V34" stroke="#7dd3fc" stroke-width="2.5"/><circle cx="16" cy="34" r="7" fill="none" stroke="#f5b544" stroke-width="2.5"/></svg>
+        <div><h3>多租户 · 角色 · API Key</h3><p>用户注册 / 登录后按 <code>admin / editor / viewer</code> 角色分权；项目读写一律按令牌中的用户过滤归属，越权访问返回 404 不泄露资源是否存在。可生成、列出与撤销 API Key（明文仅生成时返回一次），并用 API Key 换取访问令牌供 CI 调用。本地 HTML 看板与免费诊断工具仍可不登录直接使用；账号与 API Key 只用于 <code>/api/auth/*</code>、<code>/api/keys</code>、<code>/api/projects</code> 等开放接口。</p></div>
+      </article>
     </div>
+  </div>
+</section>
+
+<!-- ===== 免费诊断工具 ===== -->
+<section class="band" id="free-tool">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">免费诊断 / FREE TOOL</span>
+      <h2>在线提交品牌 + 2–20 个关键词即可获得免费诊断快照</h2>
+      <p>不需要注册账号、不需要采样计划，在产品内三步走完就能拿到一版可打印的诊断结果。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="num" style="font-size:13px;color:var(--brand);letter-spacing:2px;">步骤 01</span>
+        <h3 style="margin-top:6px;">选业务类型</h3>
+        <p>先选 B2B（企业业务）或 B2C（消费品牌），不同业务类型的问题模板与关键词建议不同。</p>
+      </article>
+      <article class="card">
+        <span class="num" style="font-size:13px;color:var(--brand);letter-spacing:2px;">步骤 02</span>
+        <h3 style="margin-top:6px;">填品牌与关键词</h3>
+        <p>提交品牌名 + 2–20 个核心业务关键词 + 联系方式。关键词用于估算 AI 侧询问量并匹配题集模板。</p>
+      </article>
+      <article class="card">
+        <span class="num" style="font-size:13px;color:var(--brand);letter-spacing:2px;">步骤 03</span>
+        <h3 style="margin-top:6px;">出诊断结果页</h3>
+        <p>结果页给出整体可见度得分、品牌提及率、平台覆盖、预估月度流失询盘，以及平台覆盖表与逐题答案表，可直接打印或存为 PDF。</p>
+      </article>
+    </div>
+    <p class="price-note">口径说明：诊断结果全部来自本地采样库的真实数据（回答、评分与引用聚合），流量类数字为「估算，需接入搜索量数据源」口径，结果页会明确标注；工具全程离线计算，不引用任何外部竞品 KPI，也不构成排名承诺。</p>
   </div>
 </section>
 
@@ -201,9 +275,9 @@
     </div>
     <div class="steps">
       <article class="step">
-        <h3>免费体检</h3>
-        <p>提交域名、行业与 3 个竞品，自动体检站点 AI 可读性并跑一轮首轮可见度基线采样。</p>
-        <p class="deliver">交付：体检报告（网页）+ 1 页摘要 + 基础修复清单</p>
+        <h3>免费体检 / 免费诊断</h3>
+        <p>在线提交品牌 + 2–20 个关键词即可获得免费诊断快照：自动体检站点 AI 可读性并跑一轮首轮可见度基线采样；也可直接使用产品内 <code>/free-tool</code> 三步流程（选 B2B / B2C → 填品牌与关键词 → 出诊断结果页），结果页含可见度得分、品牌提及率、平台覆盖与逐题答案表，可打印或存为 PDF。</p>
+        <p class="deliver">交付：体检报告（网页）+ 1 页摘要 + 基础修复清单 + 免费诊断快照</p>
       </article>
       <article class="step">
         <h3>诊断报告</h3>
@@ -329,6 +403,14 @@
         <p class="a">不能，而且我们不做任何结果承诺。AI 回答由模型生成，输出会随模型版本、检索增强、地区与登录态变化，任何声称「稳拿第一」「包被引用」的服务都不可靠，且把虚假投放形成的位次或引用情况作为收费与验收依据存在合规风险。问镜只对过程指标负责：目标题集的提及率、首位率、可见度分、事实准确度、引用覆盖率、复测一致率等可核验指标；同一份周报里也会诚实写明未达成项与采样面限制。</p>
       </details>
       <details>
+        <summary>TOP3 率、首推率、品类/品牌比这些新指标怎么算？</summary>
+        <p class="a">四个指标共用同一分母口径——「有效回答」集合（请求失败、空回答、拒答声明等异常样本单列计数，不进任何比率分母）：<br>① <code>top3_rate</code>：有效回答中品牌在推荐榜里位次 ≤3 的占比；<br>② <code>first_recommend_rate</code>（首推率）：有效回答中品牌位次 = 1 的占比；<br>③ <code>category_mention_rate</code>：仅有效「非品牌题」（题面不含品牌名 / 别名）的提及率，<code>branded_mention_rate</code> 为品牌题提及率；<br>④ <code>category_vs_brand_rate</code> = 品类题提及率 ÷ 品牌题提及率，衡量「不被点名时是否仍被推荐」，分母为 0 时显示 N/A 而不是 0。<br>位次来自对回答原文榜单的解析（数字编号、Markdown 列表、表格首列、顿号内联列表），缺失时回退到评分表的品牌位次；未提及不记为 0，而是「无位次」。报告、CLI 与看板调用同一计算入口，三处口径一致。</p>
+      </details>
+      <details>
+        <summary>趋势数据和竞品对比是怎么呈现的？</summary>
+        <p class="a">趋势分两类：「按平台趋势」按 engine（缺失时回退 model）分组，输出提及率 / TOP3 率 / 首推率 / 平均可见度；「时间趋势」优先按轮次标签分组（≥2 轮），只有一轮时按回答日期分组（≥2 个日期）。竞品对比在项目配置竞品后自动计算「自身品牌 vs 竞品」的提及率、非品牌题提及率、URL 提及率与平均可见度，竞品名与自身品牌 / 别名 / 自身域名相同时自动跳过（不与自己对比）。所有分组都标注分母与有效样本量，样本不足时显示 N/A。</p>
+      </details>
+      <details>
         <summary>数据怎么保证可复核？</summary>
         <p class="a">三层可复核：① 逐条台账 —— 每个数字都能点开原始回答、题号 × 引擎 × 次数、引用 URL 与证据级别（E1 官方链接 / E2 正文出现 / E3 站外稿带出）；② 明示口径 —— 每份报告标注分母口径、有效样本量、采样面（API 通道与免登录搜索通道结论分别标注、不混算），异常样本（拒答、空回答、改版、付费墙）单列且不进分母；③ 可复算 —— 明细 CSV 可被第三方独立复算，与看板数值一致。此外还做人工抽检校准，抽样率随规模提升。</p>
       </details>
@@ -349,7 +431,7 @@
   <div class="wrap">
     <div class="cta">
       <h2>先看看 AI 到底怎么说你</h2>
-      <p>提交域名即可获得一份官网 GEO 体检报告 + 首轮可见度基线采样结果：站点 AI 可读性逐项结论、引用结构缺口与一份可直接执行的修复清单。</p>
+      <p>提交域名即可获得一份官网 GEO 体检报告 + 首轮可见度基线采样结果：站点 AI 可读性逐项结论、引用结构缺口与一份可直接执行的修复清单；也可以先在产品内用 <code>/free-tool</code> 提交品牌 + 2–20 个关键词，拿一份免费诊断快照。</p>
       <div class="btn-row">
         <a class="btn btn-primary btn-lg" href="#contact">预约免费 GEO 体检</a>
         <a class="btn btn-ghost btn-lg" href="#pricing">查看定价</a>
@@ -415,7 +497,7 @@
       "name": "问镜 AnswerLens · GEO Radar",
       "url": "",
       "brand": { "@type": "Brand", "name": "问镜 AnswerLens" },
-      "description": "AI 可见度监测 + 官网 GEO 体检：品牌事实库与幻觉纠偏、每个数字可点开原文、官网 GEO 体检、过程指标计价不承诺排名。",
+      "description": "AI 可见度监测 + 官网 GEO 体检：品牌事实库与幻觉纠偏、每个数字可点开原文、位次与首推/TOP3 指标、按平台与时间趋势、竞品对比、免费 GEO 诊断工具、关键词库与 HVQ 问题生成器、内容单元媒体库、llms.txt 生成器、多租户与 API Key、过程指标计价不承诺排名。",
       "offers": [
         { "@type": "Offer", "name": "免费 · GEO 体检", "price": "0", "priceCurrency": "CNY" },
         { "@type": "Offer", "name": "自助 · 入门", "price": "199", "priceCurrency": "CNY" },
@@ -425,11 +507,22 @@
       ]
     },
     {
+      "@type": "WebApplication",
+      "name": "问镜 AnswerLens · 免费 GEO 诊断工具",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "在线提交品牌 + 2–20 个关键词即可获得免费诊断快照：整体可见度得分、品牌提及率、平台覆盖、预估月度流失询盘与逐题答案表，可打印导出 PDF。数据来自本地采样库，流量类数字标注为估算口径。",
+      "offers": { "@type": "Offer", "name": "免费 GEO 诊断", "price": "0", "priceCurrency": "CNY" },
+      "featureList": "位次与首推/TOP3 指标、按平台与时间趋势、竞品对比、关键词库与 HVQ 问题生成器、内容单元媒体库、llms.txt 生成器、多租户与 API Key"
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "什么是 GEO？", "acceptedAnswer": { "@type": "Answer", "text": "GEO（生成式引擎优化）指在 AI 回答生成阶段被检索、被引用、被正确描述。问镜覆盖 AI 侧可见度监测与官网侧 AI 可读性体检。" } },
         { "@type": "Question", "name": "GEO 和 SEO 有什么区别？", "acceptedAnswer": { "@type": "Answer", "text": "SEO 争取搜索结果页排名与点击，GEO 争取在 AI 答案中被提到、被引用、被说对。两者互补，问镜用独立题集与独立口径单独度量 AI 侧结果。" } },
         { "@type": "Question", "name": "你们能保证我排第一吗？", "acceptedAnswer": { "@type": "Answer", "text": "不能，也不做任何结果承诺。只对可核验的过程指标负责：提及率、首位率、可见度分、事实准确度、引用覆盖率与复测一致率。" } },
+        { "@type": "Question", "name": "TOP3 率、首推率、品类/品牌比这些新指标怎么算？", "acceptedAnswer": { "@type": "Answer", "text": "四个指标共用「有效回答」作分母（异常样本单列不进分母）：top3_rate 为位次 ≤3 的有效回答占比，first_recommend_rate 为位次 =1 的占比，category_mention_rate 为非品牌题提及率，category_vs_brand_rate = 品类题提及率 ÷ 品牌题提及率（分母为 0 时显示 N/A）。位次来自对回答原文榜单的解析，未提及记为无位次而非 0。" } },
+        { "@type": "Question", "name": "趋势数据和竞品对比是怎么呈现的？", "acceptedAnswer": { "@type": "Answer", "text": "按平台趋势按 engine（缺失回退 model）分组输出提及率 / TOP3 率 / 首推率 / 平均可见度；时间趋势优先按轮次标签分组，只有一轮时按回答日期分组。竞品对比计算自身品牌与竞品的提及率、非品牌题提及率、URL 提及率与平均可见度，竞品与自身同名时自动跳过。" } },
         { "@type": "Question", "name": "数据怎么保证可复核？", "acceptedAnswer": { "@type": "Answer", "text": "逐条台账可点开原文与引用 URL，报告标注分母口径、样本量与采样面，明细 CSV 可被第三方独立复算，并有人工抽检校准。" } },
         { "@type": "Question", "name": "支持哪些 AI 平台？", "acceptedAnswer": { "@type": "Answer", "text": "三条通道并行：国产模型 API 通道、免登录 AI 搜索通道、人工导入通道，覆盖豆包、DeepSeek、元宝、Kimi、千问、秘塔、Duck.ai 等中文语境平台，具体以当期采样计划为准。" } },
         { "@type": "Question", "name": "数据留存多久？", "acceptedAnswer": { "@type": "Answer", "text": "项目证据台账与交付档案留存不少于 3 年，包含采样记录、原始回答、引用 URL、判定依据与审核记录。" } }
