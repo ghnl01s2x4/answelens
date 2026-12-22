@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>问镜 AnswerLens · AI 可见度监测与官网 GEO 体检台</title>
+<meta name="description" content="问镜 AnswerLens 是中文优先的 AI 可见度监测与官网 GEO 体检台：品牌事实库与幻觉纠偏、每个数字可点开原文、官网 GEO 体检、过程指标计价不承诺排名。">
+<meta name="keywords" content="GEO,AI 可见度,AI 搜索可见性,官网 GEO 体检,问镜,AnswerLens,品牌事实库,幻觉纠偏,llms.txt,JSON-LD">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="问镜 AnswerLens">
+<meta property="og:title" content="问镜 AnswerLens · AI 可见度监测与官网 GEO 体检台">
+<meta property="og:description" content="中文优先的 AI 可见度监测 + 官网 GEO 体检台：透明、可复核、不承诺排名。免费 GEO 体检 ¥0 起。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="问镜 AnswerLens · AI 可见度监测与官网 GEO 体检台">
+<meta name="twitter:description" content="中文优先的 AI 可见度监测 + 官网 GEO 体检台：透明、可复核、不承诺排名。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<!-- ===== 顶栏 ===== -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="logo" viewBox="0 0 40 40" role="img" aria-label="问镜 AnswerLens 标识" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="17" fill="none" stroke="#5eead4" stroke-width="2.5"/>
+        <circle cx="20" cy="20" r="10" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".8"/>
+        <circle cx="20" cy="20" r="4" fill="#5eead4"/>
+        <path d="M30 30 L36 36" stroke="#f5b544" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>问镜 AnswerLens<small>GEO RADAR</small></span>
+    </a>
+    <nav class="main" aria-label="主导航">
+      <a href="#pain">痛点</a>
+      <a href="#pillars">四支柱</a>
+      <a href="#features">功能</a>
+      <a href="#workflow">工作流程</a>
+      <a href="#pricing">定价</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <a class="btn btn-primary topbar-cta" href="#contact">预约免费 GEO 体检</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">中文优先 · 透明可复核 · 不承诺排名</span>
+      <h1>问镜 AnswerLens：AI 可见度监测 + 官网 GEO 体检台<span class="sub">让「AI 到底怎么说你、说不说得对、官网被不被读得懂」变成每周可复核的数字与行动清单</span></h1>
+      <p class="lead">用户已经在问 AI 买什么、选哪家。你的品牌在 AI 回答里被提到没有？排第几？说的是不是真的？官网有没有被 AI 爬虫读得懂？问镜把这些变成可点击、可溯源、可交付的指标与行动清单。</p>
+      <div class="btn-row" style="margin-top:26px;">
+        <a class="btn btn-primary btn-lg" href="#contact">预约免费 GEO 体检</a>
+        <a class="btn btn-ghost btn-lg" href="#pricing">查看定价</a>
+      </div>
+      <div class="badge-row">
+        <span class="badge">免费 GEO 体检 ¥0</span>
+        <span class="badge">每个数字可点开原文</span>
+        <span class="badge">按过程指标计量，不承诺排名</span>
+      </div>
+      <p class="hero-note">价格以官网实时价格页为准；本页不承诺 AI 排名、引用或收录结果。</p>
+    </div>
+    <div class="panel" aria-label="指标示意">
+      <h3>指标看板示意（示意数据，非实测结果）</h3>
+      <div class="meter">
+        <div class="row"><span>mention_rate · 提及率</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
+        <div class="row"><span>top1_share · 首位率</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
+        <div class="row"><span>visibility_score · 可见度分</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <div class="meter">
+        <div class="row"><span>citation_rate · 引用覆盖率</span><b>—</b></div>
+        <div class="bar"><i style="width:0%"></i></div>
+      </div>
+      <p class="hint">实际看板中，每个数字都可点击展开：原始回答、题号 × 引擎 × 次数、引用 URL、证据级别 E1/E2/E3、分母口径与样本量；无分母时显示「—」而不是 0。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 痛点 ===== -->
+<section class="band" id="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">痛点 / WHY NOW</span>
+      <h2>AI 搜索时代，品牌正在「失语」</h2>
+      <p>流量入口从搜索框转向对话框，但大多数团队对 AI 回答里的自己一无所知，也无法证明任何一个数字。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card pain">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 34 L18 24 L26 30 L40 12" fill="none" stroke="#f8a1a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 40 H40" stroke="#2a3460" stroke-width="2.5" stroke-linecap="round"/><circle cx="40" cy="12" r="4" fill="#f8a1a1"/></svg>
+        <h3>品牌「失语」：问 AI 没人提你</h3>
+        <p>人工抽样问几个模型，样本小、口径不统一、下周就变样；没人能回答「在买家真实会问的问题里，AI 覆盖了哪些、漏了哪些」。</p>
+      </article>
+      <article class="card pain">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 6 L40 12 V24 C40 33 33 40 24 43 C15 40 8 33 8 24 V12 Z" fill="none" stroke="#f8a1a1" stroke-width="2.5"/><path d="M17 24 L22 30 L32 18" fill="none" stroke="#f8a1a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>模型对品牌瞎编：幻觉与误识别</h3>
+        <p>模型会编造你的价格、规模、品类，甚至把你认成别的类目。大多数工具只测「有没有被提到」，不测「说的是不是真的」。</p>
+      </article>
+      <article class="card pain">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="20" cy="20" r="12" fill="none" stroke="#f8a1a1" stroke-width="3"/><path d="M29 29 L40 40" stroke="#f8a1a1" stroke-width="3.5" stroke-linecap="round"/><path d="M14 20 H26" stroke="#f8a1a1" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>不知道 AI 从哪引用你</h3>
+        <p>回答引的是知乎、公众号、百科还是你的官网？只有一张分数，没有引用 URL 与原文，看不出「被提名」和「被引用」的差距。</p>
+      </article>
+      <article class="card pain">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="8" y="14" width="32" height="26" rx="3" fill="none" stroke="#f8a1a1" stroke-width="2.5"/><path d="M8 22 H40" stroke="#f8a1a1" stroke-width="2.5"/><path d="M17 31 L30 31" stroke="#f8a1a1" stroke-width="2.5" stroke-linecap="round"/><path d="M17 8 L12 14 L17 20" fill="none" stroke="#f8a1a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>付费买曝光无效且违规</h3>
+        <p>以「AI 排名外包」为卖点、依赖批量铺量与虚假内容的服务，属于 GEO 投毒红线；监管已明确不得把虚假投放形成的 AI 位次或引用情况作为收费或验收依据。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 四支柱 ===== -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">四支柱 / WHAT WE BUILD</span>
+      <h2>四支柱能力：把不可见的，变成可复核的</h2>
+      <p>问镜的产品只有四个支点，区别于「给一个分数就结束」的工具。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card pillar">
+        <span class="num">支柱 01</span>
+        <h3>品牌事实库 + 幻觉纠偏</h3>
+        <p>把「品牌事实」做成产品内的一等公民：事实条目 → 从 AI 回答中抽取断言 → 逐条核对（一致 / 矛盾 / 无依据）→ 关联到产生该断言的引用页面 → 输出可直接复制的定论句与纠偏待办。</p>
+      </article>
+      <article class="card pillar">
+        <span class="num">支柱 02</span>
+        <h3>每个数字可点开原文（引用 URL 溯源）</h3>
+        <p>任何一个指标都能下钻到题号 × 引擎 × 次数的逐条台账，展开原始回答、引用 URL 与证据级别（E1 官方链接 / E2 正文出现 / E3 站外稿带出），并标注分母口径与有效样本量。</p>
+      </article>
+      <article class="card pillar">
+        <span class="num">支柱 03</span>
+        <h3>官网 GEO 体检</h3>
+        <p>robots.txt 与 AI 爬虫放行矩阵、sitemap 完整性、llms.txt 存在性与 Content-Type 校验、JSON-LD 结构化数据、markdown 双胞胎可达性、AI 爬虫日志与抓取覆盖率、主流引擎收录检查 —— 每项输出「通过 / 不通过」+ 证据 + 修复建议。</p>
+      </article>
+      <article class="card pillar">
+        <span class="num">支柱 04</span>
+        <h3>过程指标计价，结果不承诺</h3>
+        <p>定价与验收只绑定可核验的过程指标（目标题集提及率、事实准确度、引用覆盖率等），不把 AI 位次与引用当作交付承诺。对齐 T/CAPT 026—2026《生成式引擎优化（GEO）可信信息传播与信息生态治理规范》与《上海市商业营销类生成式引擎优化经营活动合规指引（2026 版）》。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 产品功能 ===== -->
+<section class="band" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">产品功能 / FEATURES</span>
+      <h2>产品功能：采样、台账、指标、对比、导出、建议</h2>
+      <p>建项目 → 配题集与竞品 → 采样 → 判分 → 看指标 → 导出周报 → 出体检 → 纠偏 → 看建议，全流程在产品内闭环。</p>
+    </div>
+    <div class="feat-list">
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="8" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M24 6 V14 M24 34 V42 M6 24 H14 M34 24 H42" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>多引擎采样</h3><p>三路冗余采样：国产模型 API 通道、免登录 AI 搜索通道、人工导入（截图 / 粘贴原文 + 引用列表）。采样失败降级为警告，不阻塞整轮。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="7" y="9" width="34" height="30" rx="3" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M13 17 H35 M13 24 H35 M13 31 H25" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>40 题 × 多引擎 prompt 台账</h3><p>内置中文意图题库（发现类 / 选型对比类 / 验证题 / 准确度题 / 口碑题 / 市场认知题），题集可克隆、编辑、版本化；同题同引擎每题至少采样 2 次，按「≥50% 次数命中」记该题命中。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 40 H40" stroke="#2a3460" stroke-width="3" stroke-linecap="round"/><rect x="11" y="24" width="7" height="16" fill="#7dd3fc"/><rect x="21" y="16" width="7" height="24" fill="#5eead4"/><rect x="31" y="8" width="7" height="32" fill="#f5b544"/></svg>
+        <div><h3>核心指标看板</h3><p>mention_rate 提及率、top1_share 首位率、top3_share TOP3、visibility_score 位次加权可见度分、share_of_voice 竞品份额、citation_rate 引用覆盖率、复测一致率与异常样本单列。</p><p class="kv">口径：<code>visibility = 0.9^(position-1) × 100</code>；比率先汇总分子分母再相除。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 38 V22 M19 38 V12 M28 38 V28 M37 38 V16" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>竞品对比与信源结构</h3><p>竞品集对比看板、领先差阈值告警；引用域名按自有 / 竞品 / 社媒内容 / 资讯 / 百科归类，输出「竞品被引而我方未被引」的引用缺口清单。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 6 H30 L38 14 V42 H12 Z" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M30 6 V14 H38" fill="none" stroke="#5eead4" stroke-width="2.5"/><path d="M18 24 H32 M18 31 H32 M18 38 H26" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>周报与明细导出</h3><p>一页式周报（结论 + 变化 + 行动项 + 证据链接 + 方法论口径页），格式支持 HTML / Markdown / CSV；逐条明细 CSV 可被第三方独立复算，与看板口径一致。</p></div>
+      </article>
+      <article class="feat">
+        <svg class="ico" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 40 H40" stroke="#2a3460" stroke-width="3" stroke-linecap="round"/><path d="M24 6 L28 18 L40 24 L28 30 L24 42 L20 30 L8 24 L20 18 Z" fill="none" stroke="#f5b544" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <div><h3>优化建议与选题</h3><p>按指标组合路由到动作：低提及 + 低验证 → 站内补答案块 / 对比表 / 首句直答；低提及 + 高验证 → 站外第三方背书；高提及 + 低准确 → 事实库纠偏；高引用 + 低份额 → 对照竞品位次差异。</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 工作流程 ===== -->
+<section id="workflow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">工作流程 / HOW IT WORKS</span>
+      <h2>四步闭环：体检 → 诊断 → 监测复测 → 优化验证</h2>
+      <p>每一步都有明确交付物，客户无需培训即可把结果发给老板或客户。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>免费体检</h3>
+        <p>提交域名、行业与 3 个竞品，自动体检站点 AI 可读性并跑一轮首轮可见度基线采样。</p>
+        <p class="deliver">交付：体检报告（网页）+ 1 页摘要 + 基础修复清单</p>
+      </article>
+      <article class="step">
+        <h3>诊断报告</h3>
+        <p>人工复核体检结论、补齐品牌事实库、扩充 prompt 题集，形成缺口清单与优先级动作。</p>
+        <p class="deliver">交付：诊断报告 + 90 天行动计划</p>
+      </article>
+      <article class="step">
+        <h3>监测与复测</h3>
+        <p>每轮按固定窗口自动采样并人工抽检校准，落库逐条证据台账，支持跨轮次对比与异常样本单列。</p>
+        <p class="deliver">交付：逐条证据台账 + 周报（可点开原文）</p>
+      </article>
+      <article class="step">
+        <h3>优化与验证</h3>
+        <p>按诊断路由产出内容与站点改动，同口径复测并做前后对照：哪些动作带来了哪个指标的变化。</p>
+        <p class="deliver">交付：站点改动清单 + 稿件 + 纠偏定论句 + 对照报告</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 定价 ===== -->
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">定价 / PRICING</span>
+      <h2>定价：按过程指标计量，不按位次计价</h2>
+      <p>额度以「题数 × 引擎数 × 频率」计量，与真实采样成本一一对应；所有档位均不承诺 AI 排名或引用结果。</p>
+    </div>
+    <div class="price-grid">
+      <article class="plan">
+        <span class="pname">免费 · GEO 体检</span>
+        <div class="price">¥0</div>
+        <div class="alt">一次性体检，零门槛</div>
+        <ul>
+          <li>官网 GEO 体检全项</li>
+          <li>3 题 × 2 引擎 × 1 轮基线采样</li>
+          <li>体检报告 + 1 页摘要</li>
+          <li>基础修复清单</li>
+        </ul>
+        <p class="meter-note">按过程指标计量</p>
+        <a class="btn btn-ghost" href="#contact">预约免费体检</a>
+      </article>
+      <article class="plan featured">
+        <span class="pname">自助 · 入门</span>
+        <div class="price">¥199<small> /月</small></div>
+        <div class="alt">年付 ¥1,790</div>
+        <ul>
+          <li>20 题 × 4 引擎 × 1 轮/周</li>
+          <li>1 个项目，3 个竞品</li>
+          <li>指标看板 + 周报</li>
+          <li>HTML / Markdown / CSV 导出</li>
+          <li>品牌事实库 20 条</li>
+        </ul>
+        <p class="meter-note">按过程指标计量</p>
+        <a class="btn btn-primary" href="#contact">咨询开通</a>
+      </article>
+      <article class="plan">
+        <span class="pname">自助 · 专业</span>
+        <div class="price">¥599<small> /月</small></div>
+        <div class="alt">年付 ¥5,990</div>
+        <ul>
+          <li>60 题 × 8 引擎 × 2 轮/周</li>
+          <li>3 个项目，8 个竞品</li>
+          <li>全部看板 + 幻觉纠偏</li>
+          <li>信源结构 + Gap 分析</li>
+          <li>内容建议 + 告警</li>
+        </ul>
+        <p class="meter-note">按过程指标计量</p>
+        <a class="btn btn-ghost" href="#contact">咨询开通</a>
+      </article>
+      <article class="plan">
+        <span class="pname">代理商 / 白标</span>
+        <div class="price">¥1,999<small> /月</small></div>
+        <div class="alt">年付 ¥19,990</div>
+        <ul>
+          <li>200 题 × 12 引擎 × 2 轮/周</li>
+          <li>项目数不限，20 个客户</li>
+          <li>白标报告 + 客户 Logo</li>
+          <li>多客户看板 + 分享链接</li>
+          <li>UTM 归因 + 数据导出 API</li>
+        </ul>
+        <p class="meter-note">按过程指标计量</p>
+        <a class="btn btn-ghost" href="#contact">咨询开通</a>
+      </article>
+      <article class="plan">
+        <span class="pname">代运营</span>
+        <div class="price">¥8,000–30,000<small> /月</small></div>
+        <div class="alt">按工作量配置</div>
+        <ul>
+          <li>策略 + 选题 + 稿件</li>
+          <li>多平台发布与人工校准</li>
+          <li>品牌事实库与幻觉纠偏</li>
+          <li>站点侧改动清单</li>
+          <li>月度复测与前后对照报告</li>
+        </ul>
+        <p class="meter-note">按过程指标计量</p>
+        <a class="btn btn-ghost" href="#contact">咨询方案</a>
+      </article>
+    </div>
+    <p class="price-note">年框 / 私有化部署面议（专属引擎池、SLA、法务审阅）。以上价格以官网实时价格页为准；所有档位的验收与续费仅绑定可核验的过程指标，不包含 AI 位次、引用或收录结果承诺。</p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ / 常见问题</span>
+      <h2>常见问题</h2>
+      <p>关于方法、口径与合规，先把话说清楚。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>什么是 GEO？</summary>
+        <p class="a">GEO（Generative Engine Optimization，生成式引擎优化）指在 AI 回答生成阶段被检索、被引用、被正确描述。它不同于传统搜索引擎优化：传统 SEO 争取「结果页排名」，GEO 争取「在答案里被提到、被引用、被说对」。问镜同时覆盖两件事——AI 侧可见度监测，官网侧 AI 可读性体检（robots、sitemap、llms.txt、JSON-LD、爬虫日志、收录检查）。</p>
+      </details>
+      <details>
+        <summary>GEO 和 SEO 有什么区别？</summary>
+        <p class="a">SEO 的目标是搜索结果页的排名与点击，衡量方式是自然流量与关键词位次；GEO 的目标是生成式引擎的答案内容，衡量方式是被提及、被首位推荐、被引用为来源以及陈述是否准确。两者是互补关系：站点结构、robots 放行、sitemap、结构化数据等既是 SEO 基础，也是 AI 爬虫能否读到你的前提；但仅做 SEO 并不自动带来 AI 可见度，问镜会用独立题集与独立口径单独度量 AI 侧结果。</p>
+      </details>
+      <details>
+        <summary>你们能保证我排第一吗？</summary>
+        <p class="a">不能，而且我们不做任何结果承诺。AI 回答由模型生成，输出会随模型版本、检索增强、地区与登录态变化，任何声称「稳拿第一」「包被引用」的服务都不可靠，且把虚假投放形成的位次或引用情况作为收费与验收依据存在合规风险。问镜只对过程指标负责：目标题集的提及率、首位率、可见度分、事实准确度、引用覆盖率、复测一致率等可核验指标；同一份周报里也会诚实写明未达成项与采样面限制。</p>
+      </details>
+      <details>
+        <summary>数据怎么保证可复核？</summary>
+        <p class="a">三层可复核：① 逐条台账 —— 每个数字都能点开原始回答、题号 × 引擎 × 次数、引用 URL 与证据级别（E1 官方链接 / E2 正文出现 / E3 站外稿带出）；② 明示口径 —— 每份报告标注分母口径、有效样本量、采样面（API 通道与免登录搜索通道结论分别标注、不混算），异常样本（拒答、空回答、改版、付费墙）单列且不进分母；③ 可复算 —— 明细 CSV 可被第三方独立复算，与看板数值一致。此外还做人工抽检校准，抽样率随规模提升。</p>
+      </details>
+      <details>
+        <summary>支持哪些 AI 平台？</summary>
+        <p class="a">三条采样通道并行：① 国产模型 API 通道（自有网关批量采样，覆盖豆包 / DeepSeek / 元宝 / Kimi / 千问等中文语境模型）；② 免登录 AI 搜索通道（如秘塔、Duck.ai 等，可观察带引用与信源结构的回答）；③ 人工导入通道（截图或粘贴原文 + 引用列表，用于补齐无法自动采集的平台）。不同通道的结论分别标注采样面，不混算；具体覆盖引擎以当期采样计划为准。</p>
+      </details>
+      <details>
+        <summary>数据留存多久？</summary>
+        <p class="a">项目证据台账与交付档案留存不少于 3 年，与《上海市商业营销类生成式引擎优化经营活动合规指引（2026 版）》关于档案留存的要求对齐；留存内容包含采样记录、原始回答、引用 URL、判定依据与审核记录。留存期内可按项目导出与复算；留存期结束后的处理按协议约定执行。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA + 联系 ===== -->
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <h2>先看看 AI 到底怎么说你</h2>
+      <p>提交域名即可获得一份官网 GEO 体检报告 + 首轮可见度基线采样结果：站点 AI 可读性逐项结论、引用结构缺口与一份可直接执行的修复清单。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="#contact">预约免费 GEO 体检</a>
+        <a class="btn btn-ghost btn-lg" href="#pricing">查看定价</a>
+      </div>
+      <div class="contact-card">
+        <h3>联系我们</h3>
+        <p>如需预约免费 GEO 体检、索取定价明细或了解代理商 / 白标方案，请通过源盾 API 官网联系我们：</p>
+        <p class="link"><a href="https://api.srcapi.top/geo/">https://api.srcapi.top/geo/</a></p>
+        <p><a class="btn btn-primary" href="https://api.srcapi.top/geo/">前往源盾 API 官网提交体检</a></p>
+        <p>我们会在收到咨询后尽快与你确认站点范围与体检排期。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>问镜 AnswerLens</h4>
+        <p>中文优先的 AI 可见度监测 + 官网 GEO 体检台。把「AI 到底怎么说你、说不说得对、官网被不被读得懂」变成每周可复核、可归因、可交付的数字与行动清单。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#pillars">四支柱能力</a></li>
+          <li><a href="#features">产品功能</a></li>
+          <li><a href="#workflow">工作流程</a></li>
+          <li><a href="#pricing">定价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约免费 GEO 体检</a></li>
+          <li><a href="https://api.srcapi.top/geo/">源盾 API 官网</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>© 2026 问镜 AnswerLens · 由源盾 API 出品。本页信息仅供参考，不构成服务承诺。价格以官网实时价格页为准；产品不承诺 AI 回答排名、引用或收录结果，验收仅绑定可核验的过程指标。</p>
+      <p>方法论参考 T/CAPT 026—2026《生成式引擎优化（GEO）可信信息传播与信息生态治理规范》与《上海市商业营销类生成式引擎优化经营活动合规指引（2026 版）》。请保留引用出处，并对 AI 生成内容按要求标识。</p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "问镜 AnswerLens",
+      "alternateName": "GEO Radar",
+      "url": "",
+      "description": "中文优先的 AI 可见度监测与官网 GEO 体检台，透明可复核，不承诺排名。"
+    },
+    {
+      "@type": "Product",
+      "name": "问镜 AnswerLens · GEO Radar",
+      "url": "",
+      "brand": { "@type": "Brand", "name": "问镜 AnswerLens" },
+      "description": "AI 可见度监测 + 官网 GEO 体检：品牌事实库与幻觉纠偏、每个数字可点开原文、官网 GEO 体检、过程指标计价不承诺排名。",
+      "offers": [
+        { "@type": "Offer", "name": "免费 · GEO 体检", "price": "0", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "自助 · 入门", "price": "199", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "自助 · 专业", "price": "599", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "代理商 / 白标", "price": "1999", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "代运营", "price": "8000", "priceCurrency": "CNY", "description": "月度服务区间 ¥8,000–30,000，具体按工作量配置。" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "什么是 GEO？", "acceptedAnswer": { "@type": "Answer", "text": "GEO（生成式引擎优化）指在 AI 回答生成阶段被检索、被引用、被正确描述。问镜覆盖 AI 侧可见度监测与官网侧 AI 可读性体检。" } },
+        { "@type": "Question", "name": "GEO 和 SEO 有什么区别？", "acceptedAnswer": { "@type": "Answer", "text": "SEO 争取搜索结果页排名与点击，GEO 争取在 AI 答案中被提到、被引用、被说对。两者互补，问镜用独立题集与独立口径单独度量 AI 侧结果。" } },
+        { "@type": "Question", "name": "你们能保证我排第一吗？", "acceptedAnswer": { "@type": "Answer", "text": "不能，也不做任何结果承诺。只对可核验的过程指标负责：提及率、首位率、可见度分、事实准确度、引用覆盖率与复测一致率。" } },
+        { "@type": "Question", "name": "数据怎么保证可复核？", "acceptedAnswer": { "@type": "Answer", "text": "逐条台账可点开原文与引用 URL，报告标注分母口径、样本量与采样面，明细 CSV 可被第三方独立复算，并有人工抽检校准。" } },
+        { "@type": "Question", "name": "支持哪些 AI 平台？", "acceptedAnswer": { "@type": "Answer", "text": "三条通道并行：国产模型 API 通道、免登录 AI 搜索通道、人工导入通道，覆盖豆包、DeepSeek、元宝、Kimi、千问、秘塔、Duck.ai 等中文语境平台，具体以当期采样计划为准。" } },
+        { "@type": "Question", "name": "数据留存多久？", "acceptedAnswer": { "@type": "Answer", "text": "项目证据台账与交付档案留存不少于 3 年，包含采样记录、原始回答、引用 URL、判定依据与审核记录。" } }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
