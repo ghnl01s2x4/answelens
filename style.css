@@ -1,4 +1,4 @@
-/* 问镜 AnswerLens · 静态落地页样式（无外部依赖） */
+/* 问镜 AnswerLens v1.0.0 · 静态落地页样式（无外部依赖） */
 :root{
   --bg:#0b1020;
   --bg-soft:#111832;
@@ -32,6 +32,7 @@ h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
 p{margin:0 0 1em;}
 ul{margin:.4em 0 0;padding-left:1.2em;}
 li{margin:.25em 0;}
+code{background:var(--bg-soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13.5px;color:var(--brand-2);font-family:"JetBrains Mono",Consolas,monospace;}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
 .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#06231f;padding:8px 14px;border-radius:0 0 8px 0;z-index:99;}
 .skip:focus{left:0;}
@@ -44,7 +45,7 @@ li{margin:.25em 0;}
 .brand .logo{width:34px;height:34px;flex:0 0 34px;}
 .brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:2px;}
 nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;}
-nav.main a{color:var(--muted);padding:8px 11px;border-radius:8px;font-size:14.5px;}
+nav.main a{color:var(--muted);padding:8px 10px;border-radius:8px;font-size:14px;}
 nav.main a:hover{color:var(--text);background:var(--card);text-decoration:none;}
 .topbar .btn{font-size:14px;padding:8px 14px;}
 
@@ -62,15 +63,16 @@ nav.main a:hover{color:var(--text);background:var(--card);text-decoration:none;}
 .hero .wrap{position:relative;}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;}
 .eyebrow{display:inline-block;font-size:13px;letter-spacing:1px;color:var(--brand);border:1px solid rgba(94,234,212,.35);background:rgba(94,234,212,.08);padding:5px 12px;border-radius:999px;margin-bottom:18px;}
-h1{font-size:clamp(28px,4.6vw,46px);letter-spacing:.5px;}
-h1 .sub{display:block;font-size:clamp(15px,2.2vw,20px);font-weight:500;color:var(--muted);letter-spacing:1px;margin-top:8px;}
-.lead{font-size:17.5px;color:#cfd7f5;max-width:60ch;}
+h1{font-size:clamp(28px,4.4vw,44px);letter-spacing:.5px;}
+h1 .sub{display:block;font-size:clamp(15px,2.1vw,19.5px);font-weight:500;color:var(--muted);letter-spacing:.8px;margin-top:8px;}
+.lead{font-size:17px;color:#cfd7f5;max-width:62ch;}
 .hero-note{margin-top:18px;font-size:13.5px;color:var(--muted);}
 .badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
 .badge{font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:999px;}
+.badge-v1{color:var(--brand);border-color:rgba(94,234,212,.45);background:rgba(94,234,212,.10);font-weight:600;}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;}
 .panel h3{font-size:15px;color:var(--brand-2);margin-bottom:12px;letter-spacing:.5px;}
-.meter{margin-bottom:14px;}
+.meter{margin-bottom:13px;}
 .meter .row{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-bottom:6px;}
 .meter .row b{color:var(--text);font-weight:600;}
 .bar{height:8px;background:var(--bg-soft);border-radius:99px;overflow:hidden;border:1px solid var(--line);}
@@ -80,7 +82,7 @@ h1 .sub{display:block;font-size:clamp(15px,2.2vw,20px);font-weight:500;color:var
 /* 区块通用 */
 section{padding:60px 0;}
 section.band{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-.sec-head{max-width:760px;margin-bottom:34px;}
+.sec-head{max-width:820px;margin-bottom:34px;}
 .sec-head h2{font-size:clamp(22px,3.2vw,32px);}
 .sec-head p{color:var(--muted);margin:0;}
 .tag{display:inline-block;font-size:12.5px;color:var(--brand);letter-spacing:1px;margin-bottom:10px;}
@@ -98,6 +100,22 @@ section.band{background:var(--bg-soft);border-top:1px solid var(--line);border-b
 .pillar{border-top:3px solid var(--brand);}
 .pillar .num{font-size:13px;color:var(--brand);letter-spacing:2px;}
 
+/* v1.0.0 四层评价卡与实战案例卡片 */
+.layer-card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--brand-2);border-radius:var(--radius);padding:20px;}
+.layer-card .ltag{display:inline-block;font-size:12px;font-weight:700;color:#062a26;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:2px 9px;border-radius:999px;margin-bottom:10px;}
+.layer-card h3{font-size:17px;margin-bottom:8px;}
+.layer-card p{font-size:14.4px;color:var(--muted);margin:0;}
+.case-showcase{background:linear-gradient(135deg,rgba(94,234,212,.09),rgba(125,211,252,.06));border:1px solid rgba(94,234,212,.45);border-radius:18px;padding:28px;}
+.case-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0;}
+.case-kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;}
+.case-kpi .v{font-size:24px;font-weight:800;color:var(--brand);}
+.case-kpi .k{font-size:13px;color:var(--muted);margin-top:4px;}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);margin:18px 0;}
+table.data-tbl{width:100%;border-collapse:collapse;min-width:640px;font-size:14.2px;}
+table.data-tbl th,table.data-tbl td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+table.data-tbl th{background:var(--card-2);color:var(--brand-2);font-weight:600;}
+table.data-tbl tr:last-child td{border-bottom:none;}
+
 /* 功能表 */
 .feat-list{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);}
 .feat{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;}
@@ -105,7 +123,6 @@ section.band{background:var(--bg-soft);border-top:1px solid var(--line);border-b
 .feat h3{font-size:16px;margin:0 0 4px;}
 .feat p{margin:0;font-size:14.5px;color:var(--muted);}
 .kv{font-size:14px;color:var(--muted);margin-top:8px;}
-.kv code{background:var(--bg-soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px;color:var(--brand-2);}
 
 /* 流程 */
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
@@ -129,21 +146,20 @@ section.band{background:var(--bg-soft);border-top:1px solid var(--line);border-b
 .price-note{margin-top:18px;font-size:13.5px;color:var(--muted);}
 
 /* FAQ */
-.faq{display:grid;gap:12px;max-width:900px;}
+.faq{display:grid;gap:12px;max-width:920px;}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;}
 .faq summary{cursor:pointer;font-weight:600;font-size:16px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;}
 .faq summary::-webkit-details-marker{display:none;}
 .faq summary:after{content:"+";color:var(--brand);font-size:20px;line-height:1;}
 .faq details[open] summary:after{content:"−";}
 .faq .a{color:var(--muted);font-size:15px;padding:0 0 16px;margin:0;}
-.faq .a ul{margin-top:6px;}
 
 /* CTA */
 .cta{background:linear-gradient(135deg,rgba(94,234,212,.14),rgba(125,211,252,.10));border:1px solid var(--line);border-radius:20px;padding:38px 30px;text-align:center;}
 .cta h2{margin-bottom:10px;}
-.cta p{color:var(--muted);max-width:660px;margin:0 auto 22px;}
+.cta p{color:var(--muted);max-width:680px;margin:0 auto 22px;}
 .cta .btn-row{justify-content:center;}
-.contact-card{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:left;max-width:760px;margin-left:auto;margin-right:auto;}
+.contact-card{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:left;max-width:780px;margin-left:auto;margin-right:auto;}
 .contact-card h3{font-size:17px;}
 .contact-card p{color:var(--muted);margin:0 0 10px;}
 .contact-card .link{font-weight:600;}
@@ -159,7 +175,7 @@ footer ul{list-style:none;padding:0;margin:0;}
 /* 响应式 */
 @media (max-width:1024px){
   .price-grid{grid-template-columns:repeat(2,1fr);}
-  .g4{grid-template-columns:repeat(2,1fr);}
+  .g4,.case-kpis{grid-template-columns:repeat(2,1fr);}
   .steps{grid-template-columns:repeat(2,1fr);}
   .foot-grid{grid-template-columns:1fr 1fr;}
 }
@@ -174,25 +190,12 @@ footer ul{list-style:none;padding:0;margin:0;}
   .wrap{padding:0 16px;}
   section{padding:44px 0;}
   .hero{padding:40px 0 36px;}
-  .g2,.g3,.g4,.feat-list,.steps,.price-grid{grid-template-columns:1fr;}
+  .g2,.g3,.g4,.case-kpis,.feat-list,.steps,.price-grid{grid-template-columns:1fr;}
   .lead{font-size:16px;}
   .plan .price{font-size:24px;}
   .btn{width:100%;text-align:center;}
   .btn-row .btn{width:100%;}
   .cta{padding:30px 18px;}
   .faq summary{font-size:15.2px;}
-}
-@media (max-width:375px){
-  body{font-size:15px;line-height:1.7;}
-  .wrap{padding:0 14px;}
-  h1{font-size:25px;}
-  h1 .sub{font-size:14px;}
-  .brand{font-size:17px;}
-  .brand small{letter-spacing:1px;}
-  .btn-lg{padding:12px 16px;font-size:15px;}
-  .card,.plan,.step,.feat{padding:16px;}
-  .contact-card{padding:18px;}
-  .faq details{padding:2px 14px;}
-  .cta h2{font-size:20px;}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}

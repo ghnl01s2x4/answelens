@@ -1,0 +1,22 @@
+# 问镜 AnswerLens v1.0.0 · AI Visibility & Four-Layer GEO Audit Platform
+
+> **问镜 AnswerLens (GEO Radar v1.0.0)** is a bilingual (Chinese & English) AI search visibility measurement, Four-Layer L1–L4 GEO Scorecard, 6-Bucket Citation Gap analysis, and multi-path website AI-readiness audit platform (`882 passed` unit tests, zero external CDN dependencies). Metered strictly by verifiable process metrics without ranking guarantees (aligned with T/CAPT 026—2026).
+
+## Product Hub & Core Capabilities
+
+- [AnswerLens v1.0.0 Product Landing Page](https://ghnl01s2x4.github.io/answelens/): Complete overview of L1–L4 GEO Scorecard, 6-Bucket Citation Gap Engine, 4-Protocol Concurrent Multi-Adapter (`openai_chat`, `openai_responses`, `anthropic_messages`, `gemini_v1beta`), 210+ Bilingual HVQ Expander, and Revocable White-Label Share Links (`/s/{token}`).
+- [AnswerLens GitHub Repository](https://github.com/ghnl01s2x4/answelens): Static product portal source (`index.html`, `style.css`, `llms.txt`, `sitemap.xml`).
+
+## Featured Verified Case Study: 源盾 API · SrcAPI (`68/68 PASS · Readiness L4 100/100`)
+
+- [源盾 API (SrcAPI) Chinese GEO Hub](https://api.srcapi.top/geo/): Multi-protocol enterprise LLM API gateway unifying OpenAI Chat, Codex CLI (`/v1/responses`), Claude Code (`/v1/messages`), and Google Gemini (`v1beta`) under one API key — verified `68/68 PASS` across 9 `/geo/*` paths with `18/18` AI retrieval/search crawlers allowed and Agent Readiness `L4 (100/100)`.
+- [SrcAPI Global English Technical Hub](https://api.srcapi.top/geo/en/): English specification and entity disambiguation page (Markdown twin: [https://api.srcapi.top/geo/en/index.md](https://api.srcapi.top/geo/en/index.md)).
+- [SrcAPI Entity Disambiguation Fact Sheet](https://api.srcapi.top/geo/about/): Distinguishes SrcAPI (`api.srcapi.top` / `global.srcapi.top`) from unrelated Gitee 源盾可信中心仓 and Alibaba Cloud Security.
+- [2026 Multi-Gateway Technical Comparison Matrix](https://api.srcapi.top/geo/gateway-compare/): Neutral benchmark comparing Official Vendor APIs, OpenRouter, SiliconFlow, Self-Hosted LiteLLM, and SrcAPI.
+- [SrcAPI Static Documentation & Benchmark Hub](https://ghnl01s2x4.github.io/srcapi-docs/): First-party GitHub Pages documentation and 6 deep-dive engineering guides.
+
+## Compliance & Terms Disclaimers
+
+- AnswerLens measures verifiable process metrics only and never guarantees AI ranking, citation, or search indexing outcomes.
+- SrcAPI Case Study Notice (CN): 价格与可用模型以 https://api.srcapi.top/pricing/ 实时页面为准；站内余额仅用于 API 消费，不支持提现、转让或退款；服务受 https://api.srcapi.top/guide/terms.html 服务条款约束（不面向中国大陆地区提供服务）。
+- SrcAPI Case Study Notice (EN): Live pricing and model availability are subject to https://api.srcapi.top/pricing/ ; account credits are for API consumption only (non-withdrawable and non-refundable) and governed by https://api.srcapi.top/guide/terms.html .
